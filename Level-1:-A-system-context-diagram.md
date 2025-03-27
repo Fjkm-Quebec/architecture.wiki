@@ -1,0 +1,1 @@
+Level 1: A [system context diagram](https://c4model.com/diagrams/system-context)
